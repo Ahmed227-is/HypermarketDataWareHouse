@@ -1,0 +1,10 @@
+1) Nombre de commande par zone, par catégorie sur une période donnée, filtre sur les années, les catégorie et les zones
+2) Montant total des ventes, des quantités vendus et le profits réalisés(moyenne)
+3) le nombre de produits retournés et leurs sous-catégories
+4) le montant moyen de perte des commandes retournés
+
+## Observations après présentation du projet dans le but d'améliorer le rendu final
+
+1) CHERCHER A BIEN COMPRENDRE L'IMPORTANCE DE LA TABLE DES FAITS
+2) CHERCHER A COMPRENDRE L'AUTOMATISATION QUE GANAMÉ A PRESENTER ET MEME ENCORE PLUS. LEUR IMPORTANCE …..
+3) LES ELEMENTS PERMETTANT DE TRAITER LES TABLES DEPUIS TALEND
